@@ -22,7 +22,19 @@
 
 공공데이터포털 마이페이지에서 발급된 **일반 인증키**를 준비하세요. Encoding 또는 Decoding 키 어느 쪽을 입력해도 설치 스크립트가 한 번 정규화합니다.
 
-## 2. Windows 빠른 설치
+## 2. Windows 원클릭 설치 (권장)
+
+가장 쉬운 방법은 [install-onbid-mcp.bat](./install-onbid-mcp.bat)을 내려받아 더블클릭하는 것입니다. 설치 마법사가 다음 작업을 순서대로 안내하고 실행합니다.
+
+- 필요한 공공데이터포털 API 3개 설명 및 신청 페이지 열기
+- 동일 서비스키로 활용신청하도록 안내
+- 일반 인증키 보안 입력 및 목록 API 1회 검증
+- GitHub 마켓플레이스 추가 또는 업데이트
+- 온비드 플러그인 설치·활성 상태와 키 등록 여부 확인
+
+BAT 파일만 따로 내려받아 실행해도 GitHub에서 최신 PowerShell 설치 마법사를 받아 진행합니다. API 키는 화면에 표시하지 않으며 채팅이나 파일에 저장하지 않습니다.
+
+## 3. Windows PowerShell 설치
 
 PowerShell에서 실행합니다.
 
@@ -38,6 +50,8 @@ powershell -ExecutionPolicy Bypass -File .\onbid_mcp\scripts\install.ps1
 - `onbid-public-auction` 플러그인 설치
 
 설치 후 Codex 앱을 완전히 다시 시작하세요. API 검증을 건너뛰려면 `-SkipValidation`을 추가할 수 있습니다.
+
+기존 Windows PowerShell 5.1에서도 한글이 깨지지 않도록 설치 스크립트를 UTF-8 BOM 형식으로 제공합니다.
 
 ## 수동 설치 및 다른 운영체제
 
