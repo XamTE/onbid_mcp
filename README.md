@@ -92,7 +92,7 @@ npm run dev
 
 ## 배포
 
-Vercel에 배포한 뒤 `plugins/onbid-public-auction/.mcp.json`의 URL을 실제 `/api/mcp` 주소로 맞추면 됩니다. 서버 공용 API 키는 필요하지 않습니다.
+공개 MCP 엔드포인트는 `https://onbid-mcp.vercel.app/api/mcp`입니다. 서버 공용 API 키는 필요하지 않습니다. 포크하여 자체 배포한다면 `plugins/onbid-public-auction/.mcp.json`의 URL을 새 `/api/mcp` 주소로 변경하세요.
 
 ## 라이선스와 책임
 
