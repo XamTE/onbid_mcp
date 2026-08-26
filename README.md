@@ -24,7 +24,7 @@
 
 ## 2. Windows 원클릭 설치 (권장)
 
-가장 쉬운 방법은 [install-onbid-mcp.bat](./install-onbid-mcp.bat)을 내려받아 더블클릭하는 것입니다. 설치 마법사가 다음 작업을 순서대로 안내하고 실행합니다.
+가장 쉬운 방법은 [install-onbid-mcp.bat 원클릭 설치 파일을 다운로드](https://github.com/XamTE/onbid_mcp/releases/download/v0.1.0/install-onbid-mcp.bat)하여 더블클릭하는 것입니다. 설치 마법사가 다음 작업을 순서대로 안내하고 실행합니다.
 
 - 필요한 공공데이터포털 API 3개 설명 및 신청 페이지 열기
 - 동일 서비스키로 활용신청하도록 안내
