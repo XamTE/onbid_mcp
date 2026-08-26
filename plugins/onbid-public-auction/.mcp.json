@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "onbid_public_auction": {
+      "type": "http",
+      "url": "https://onbid-mcp-xamte.vercel.app/api/mcp",
+      "bearer_token_env_var": "ONBID_SERVICE_KEY"
+    }
+  }
+}

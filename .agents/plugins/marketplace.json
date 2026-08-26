@@ -1,0 +1,20 @@
+{
+  "name": "xamte-onbid",
+  "interface": {
+    "displayName": "XamTE Onbid"
+  },
+  "plugins": [
+    {
+      "name": "onbid-public-auction",
+      "source": {
+        "source": "local",
+        "path": "./plugins/onbid-public-auction"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Real Estate"
+    }
+  ]
+}
