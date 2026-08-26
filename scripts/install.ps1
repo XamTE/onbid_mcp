@@ -45,7 +45,12 @@ try {
 
   $marketplaces = @()
   try {
-    $marketplaces = @((& codex plugin marketplace list --json 2>$null | ConvertFrom-Json))
+    $marketplaceResponse = & codex plugin marketplace list --json 2>$null | ConvertFrom-Json
+    if ($null -ne $marketplaceResponse.marketplaces) {
+      $marketplaces = @($marketplaceResponse.marketplaces)
+    } else {
+      $marketplaces = @($marketplaceResponse)
+    }
   } catch {
     $marketplaces = @()
   }
